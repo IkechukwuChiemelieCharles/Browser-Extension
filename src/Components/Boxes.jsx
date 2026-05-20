@@ -11,7 +11,7 @@ function Boxes({ filter, setFilter, filteredBoxes, boxData, setBoxData }) {
 
   useEffect(function () {
     async function boxApi() {
-      const res = await fetch("./public/data.json");
+      const res = await fetch("/data.json");
       const data = await res.json();
       setBoxData(data);
     }
