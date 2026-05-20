@@ -48,10 +48,7 @@ function Header() {
       </div>
 
       <button className="datkModeToggle" onClick={bgToggle}>
-        <img
-          src={`./public/images/icon-${theme ? "moon" : "sun"}.svg`}
-          alt=""
-        />
+        <img src={`/images/icon-${theme ? "moon" : "sun"}.svg`} alt="" />
       </button>
     </nav>
   );
